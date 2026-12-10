@@ -1,0 +1,3 @@
+# Ftrack Studio
+
+Windows reference.
